@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { io } from "socket.io-client";
 
-const socket = io("http://localhost:5001");
+const socket = io();
 
 export default function Home() {
   const [message, setMessage] = useState("");
